@@ -1,0 +1,14 @@
+{"player": [
+    {"nama": "Upin",
+    "pinjam": [
+    {"judul": "Cara biar jadi tinggi", "tanggal": "2001-02-19", "kembali": false},
+    {"judul": "Cara tumbuhin rambut", "tanggal": "2001-02-15", "kembali": true}
+    ]
+  },
+  {"nama": "Meimei",
+   "pinjam": [
+    {"judul": "Belajar kungfu", "tanggal": "2001-02-18", "kembali": false}
+   ]
+  }
+ ]
+}
